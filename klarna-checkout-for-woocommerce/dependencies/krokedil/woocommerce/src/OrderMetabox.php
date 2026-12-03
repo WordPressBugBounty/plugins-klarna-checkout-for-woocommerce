@@ -226,7 +226,7 @@ abstract class OrderMetabox implements MetaboxInterface
         if ($tip) {
             ?>
 				<?php 
-            echo wp_kses_post(wc_help_tip($tip));
+            echo wp_kses_post(\wc_help_tip($tip));
             ?>
 			<?php 
         }
@@ -324,7 +324,7 @@ abstract class OrderMetabox implements MetaboxInterface
         if ($tip) {
             ?>
 					<?php 
-            echo wp_kses_post(wc_help_tip($tip));
+            echo wp_kses_post(\wc_help_tip($tip));
             ?>
 				<?php 
         }

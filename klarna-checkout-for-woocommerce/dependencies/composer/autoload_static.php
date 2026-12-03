@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitb8aee8296192d0086586b33de8b773f8
+class ComposerStaticInit21078b593d76e574d0f1520e2848e3ad
 {
     public static $prefixLengthsPsr4 = array (
         'K' =>
@@ -52,6 +52,12 @@ class ComposerStaticInitb8aee8296192d0086586b33de8b773f8
         'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\Navigation' => __DIR__ . '/..' . '/krokedil/settings-page/src/Navigation.php',
         'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\Page' => __DIR__ . '/..' . '/krokedil/settings-page/src/Page.php',
         'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\SettingsPage' => __DIR__ . '/..' . '/krokedil/settings-page/src/SettingsPage.php',
+        'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\SetupChecks\\Check' => __DIR__ . '/..' . '/krokedil/settings-page/src/SetupChecks/Check.php',
+        'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\SetupChecks\\CheckResult' => __DIR__ . '/..' . '/krokedil/settings-page/src/SetupChecks/CheckResult.php',
+        'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\SetupChecks\\Checks' => __DIR__ . '/..' . '/krokedil/settings-page/src/SetupChecks/Checks.php',
+        'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\SetupChecks\\DetailedSetupCheck' => __DIR__ . '/..' . '/krokedil/settings-page/src/SetupChecks/DetailedSetupCheck.php',
+        'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\SetupChecks\\Registry' => __DIR__ . '/..' . '/krokedil/settings-page/src/SetupChecks/Registry.php',
+        'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\SetupChecks\\SetupCheck' => __DIR__ . '/..' . '/krokedil/settings-page/src/SetupChecks/SetupCheck.php',
         'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\Shipping' => __DIR__ . '/..' . '/krokedil/settings-page/src/Shipping.php',
         'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\Support' => __DIR__ . '/..' . '/krokedil/settings-page/src/Support.php',
         'KrokedilKlarnaCheckoutDeps\\Krokedil\\SettingsPage\\Traits\\Layout' => __DIR__ . '/..' . '/krokedil/settings-page/src/Traits/Layout.php',
@@ -132,9 +138,9 @@ class ComposerStaticInitb8aee8296192d0086586b33de8b773f8
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitb8aee8296192d0086586b33de8b773f8::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitb8aee8296192d0086586b33de8b773f8::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitb8aee8296192d0086586b33de8b773f8::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit21078b593d76e574d0f1520e2848e3ad::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit21078b593d76e574d0f1520e2848e3ad::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit21078b593d76e574d0f1520e2848e3ad::$classMap;
 
         }, null, ClassLoader::class);
     }
